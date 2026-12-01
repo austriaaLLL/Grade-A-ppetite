@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Grade-A Appetite</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div id="game-container">
+
+    <!-- 1. TITLE SCREEN -->
+    <section id="screen-title" class="screen active" style="background-image: url('assets/title-bg.jpg');">
+      <div class="title-panel">
+        <div class="title-box">
+          <span class="title-sub">GRADE - A</span>
+          <h1 class="title-main">Appetite</h1>
+        </div>
+        <nav class="title-menu">
+          <button id="btn-new-game" class="menu-btn">new game</button>
+          <button id="btn-continue" class="menu-btn">continue</button>
+          <button id="btn-cutscenes" class="menu-btn">cutscenes</button>
+          <button id="btn-credits" class="menu-btn">credits</button>
+        </nav>
+      </div>
+    </section>
+
+    <!-- 2. MAIN GAMEPLAY SCREEN -->
+    <section id="screen-game" class="screen">
+      <!-- Background Layer -->
+      <div id="bg-layer"></div>
+
+      <!-- Character Sprites Layer -->
+      <div id="character-layer"></div>
+
+      <!-- Smooth Scene/BG Fade Curtain -->
+      <div id="scene-fader"></div>
+
+      <!-- Shield active ONLY when UI is hidden to catch clicks/keys safely -->
+      <div id="unhide-shield" class="hidden"></div>
+
+      <!-- All Hideable UI -->
+      <div id="game-ui">
+        <!-- Top Bar -->
+        <div class="top-bar">
+          <div class="top-left">
+            <button id="btn-save-menu" class="hud-btn" title="Save Game">
+              <!-- Floppy Disk Icon -->
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor">
+                <path d="M17 3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14c1.1 0 2-.9 2-2V7l-4-4zm-5 16c-1.66 0-3-1.34-3-3s1.34-3 3-3 3 1.34 3 3-1.34 3-3 3zm3-10H5V5h10v4z"/>
+              </svg>
+            </button>
+            <button id="btn-hide-ui" class="hud-btn">hide<br>window</button>
+          </div>
+
+          <div class="top-right">
+            <button id="btn-log" class="hud-btn">log</button>
+          </div>
+        </div>
+
+        <!-- Dialogue Area -->
+        <div id="dialogue-wrapper">
+          <div id="speaker-box">Lacio</div>
+          <div id="dialogue-box">
+            <p id="dialogue-text"></p>
+            <span class="dialogue-dots">.......</span>
+          </div>
+          <div class="continue-hint">&gt; click any button to continue</div>
+        </div>
+      </div>
+
+      <!-- Branching Choice Overlay -->
+      <div id="choice-overlay" class="overlay hidden">
+        <div id="choice-box" class="choice-card">
+          <p id="choice-prompt">Where should I go first?</p>
+          <div id="choice-buttons" class="choice-buttons"></div>
+        </div>
+      </div>
+
+      <!-- Dialogue Log Modal -->
+      <div id="modal-log" class="overlay hidden">
+        <div class="modal-card">
+          <div class="modal-header">
+            <h2>Dialogue Log</h2>
+            <button id="btn-close-log" class="hud-btn">close</button>
+          </div>
+          <div id="log-content"></div>
+        </div>
+      </div>
+
+      <!-- End of Demo Fade Overlay -->
+      <div id="end-overlay" class="hidden">
+        <div class="end-content">
+          <p>This is the end of the demo.<br>Save the game and return to the home screen or replay?</p>
+          <div class="end-actions">
+            <button id="btn-end-save-home" class="menu-btn">save &amp; home</button>
+            <button id="btn-end-replay" class="menu-btn">replay</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. CONTINUE / LOAD SCREEN -->
+    <section id="screen-continue" class="screen sub-screen">
+      <div class="sub-panel">
+        <h2>Saved Progress</h2>
+        <div id="save-slot-info" class="info-box">No save data found.</div>
+        <div class="sub-actions">
+          <button id="btn-load-save" class="menu-btn">load save</button>
+          <button class="menu-btn btn-back-title">back</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. CUTSCENES GALLERY SCREEN -->
+    <section id="screen-cutscenes" class="screen sub-screen">
+      <div class="sub-panel">
+        <h2>Cutscenes</h2>
+        <div class="gallery-grid">
+          <div class="gallery-item">Scene 01: Cafeteria</div>
+          <div class="gallery-item locked">Locked</div>
+        </div>
+        <button class="menu-btn btn-back-title">back</button>
+      </div>
+    </section>
+
+    <!-- 5. CREDITS SCREEN -->
+    <section id="screen-credits" class="screen sub-screen">
+      <div class="sub-panel">
+        <h2>Credits</h2>
+        <div class="info-box">
+          <p><strong>Grade-A Appetite</strong></p>
+            <p>Austria: Programmer, Main Storyboard Artist and Scriptwriter, Character Art</p> 
+            <p>Lumawag: Character Art, Background-finder</p>
+            <p>Milangco: Character Art, Co-Storyboard Artist</p>
+            <p>Dejeto: Character Dialogue</p>
+            <p>Retes: Storyboard Concept, Background-finder</p>
+            <p>Villamor: Plot</p>
+          <br>
+          <hr>
+          <br>
+          <p>Programs used:</p>
+            <p>For Background images: Pinterest, Google, IbisPaint</p>
+            <p>For Character Art: Gacha Life, Lunime</p>
+          <br>
+            <p>All characters are fictional and any similarities to real-life people are coincidental and unintended.</p>
+        </div>
+        <button class="menu-btn btn-back-title">back</button>
+      </div>
+    </section>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
