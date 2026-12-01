@@ -551,8 +551,13 @@ const SCENES = {
       speaker: "MC",
       text: "Without waiting for 'Seb' to add anything, I grabbed my luggage and made a quick, quiet exit. " +
       "Preferably before the 'street menace' decided to take his frustration out on me.",
-      characters: []
+      characters: [],
+      nextScene: "hub"
     },
+  ],
+
+  dorms: [
+
   ],
 
   // 5. Ending scene with MC dialogue depending on visit order
