@@ -203,7 +203,7 @@ const SCENES = {
       "I'm also super smart 'cause I can play chess! Hehehe... " +
       "And I've got this body 'cause I'm a swimmer! I'm a flat six-footer, too!”",
       characters: [
-        { src: "assets/sprites/penelope/pen-red-s.png", x: "18%", scale: 0.95, active: true },
+        { src: "assets/sprites/penelope/pen-red-s.png", x: "18%", scale: 0.95, active: false },
         { src: "assets/sprites/lacio/lacio-smug-rarm.png", x: "48%", scale: 1.05, active: true },
         { src: "assets/sprites/spritesbg-char.png", x: "68%", scale: 0.55, active: false }
       ],
@@ -212,7 +212,7 @@ const SCENES = {
       bg: "assets/bgs/cafeteria.jpg",
       text: "The blonde girl didn't move an inch. If anything, her expression seemed to sour with every passing second.",
       characters: [
-        { src: "assets/sprites/penelope/pen-red-s.png", x: "18%", scale: 0.95, active: true },
+        { src: "assets/sprites/penelope/pen-red-s.png", x: "18%", scale: 0.95, active: false },
         { src: "assets/sprites/lacio/lacio-proud-mc.png", x: "48%", scale: 1.05, active: true },
         { src: "assets/sprites/spritesbg-char.png", x: "68%", scale: 0.55, active: false }
       ],
@@ -223,7 +223,7 @@ const SCENES = {
       text: "“I'm super honest, too! The most honest person you'll ever meet, so ya know I'm treating you right! " +
       "Lacio Dolmer is the most perfectest boyfriend. Date me, Penelope!”",
       characters: [
-        { src: "assets/sprites/penelope/pen-red-s.png", x: "18%", scale: 0.95, active: true },
+        { src: "assets/sprites/penelope/pen-red-s.png", x: "18%", scale: 0.95, active: false },
         { src: "assets/sprites/lacio/lacio-proud-mo.png", x: "48%", scale: 1.05, active: true },
         { src: "assets/sprites/spritesbg-char.png", x: "68%", scale: 0.55, active: false }
       ],
@@ -234,7 +234,7 @@ const SCENES = {
       text: "“Lacio. You are getting cafeteria grime on my shoes. Back away, or I will push you.”",
       characters: [
         { src: "assets/sprites/penelope/pen-red-mo.png", x: "18%", scale: 0.95, active: true },
-        { src: "assets/sprites/lacio/lacio-silencio.png", x: "48%", scale: 1.05, active: true },
+        { src: "assets/sprites/lacio/lacio-silencio.png", x: "48%", scale: 1.05, active: false },
         { src: "assets/sprites/spritesbg-char.png", x: "68%", scale: 0.55, active: false }
       ],
     },
@@ -244,7 +244,7 @@ const SCENES = {
       text: "“I am the student council president, not a daycare worker for unemployed man-children.”",
       characters: [
         { src: "assets/sprites/penelope/pen-mo.jpg", x: "18%", scale: 0.95, active: true },
-        { src: "assets/sprites/lacio/lacio-silencio.png", x: "48%", scale: 1.05, active: true },
+        { src: "assets/sprites/lacio/lacio-silencio.png", x: "48%", scale: 1.05, active: false },
         { src: "assets/sprites/spritesbg-char.png", x: "68%", scale: 0.55, active: false }
       ],
     },
@@ -253,7 +253,7 @@ const SCENES = {
       speaker: "LACIO",
       text: "“But Penelope—!”",
       characters: [
-        { src: "assets/sprites/penelope/pen-default.png", x: "18%", scale: 0.95, active: true },
+        { src: "assets/sprites/penelope/pen-default.png", x: "18%", scale: 0.95, active: false },
         { src: "assets/sprites/lacio/lacio-scared.png", x: "48%", scale: 1.05, active: true },
         { src: "assets/sprites/spritesbg-char.png", x: "68%", scale: 0.55, active: false }
       ],
@@ -264,7 +264,7 @@ const SCENES = {
       text: "“I would rather go blind than date you, Dolmer. Now move.”",
       characters: [
         { src: "assets/sprites/penelope/pen-ecg-mo.png", x: "18%", scale: 0.95, active: true },
-        { src: "assets/sprites/lacio/lacio-scared.png", x: "48%", scale: 1.05, active: true },
+        { src: "assets/sprites/lacio/lacio-scared.png", x: "48%", scale: 1.05, active: false },
         { src: "assets/sprites/spritesbg-char.png", x: "68%", scale: 0.55, active: false }
       ],
     },
@@ -273,8 +273,8 @@ const SCENES = {
       text: "Penelope folded her gloved hands in front of her, flicking imaginary dust off her sleeve. " +
       "Lacio's shoulders slumped like a popped balloon.",
       characters: [
-        { src: "assets/sprites/penelope/pen-default.png", x: "18%", scale: 0.95, active: true },
-        { src: "assets/sprites/lacio/lacio-silencio.png", x: "48%", scale: 1.05, active: true },
+        { src: "assets/sprites/penelope/pen-default.png", x: "18%", scale: 0.95, active: false },
+        { src: "assets/sprites/lacio/lacio-silencio.png", x: "48%", scale: 1.05, active: false },
         { src: "assets/sprites/spritesbg-char.png", x: "68%", scale: 0.55, active: false }
       ],
     },
