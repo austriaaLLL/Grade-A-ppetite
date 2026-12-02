@@ -39,14 +39,14 @@ const SCENES = {
       characters: []
     },
     {
-      bg: "assets/bgs/MSU.jpg",
+      bg: "assets/bgs/msu.jpg",
       centered: true,
       speaker: "MC",
       text: "Midas State Academy.",
       characters: []
     },
     {
-      bg: "assets/bgs/MSU-but-blurry.jpg",
+      bg: "assets/bgs/msu.jpg",
       centered: true,
       speaker: "MC",
       text: "A world-class institution for the children of politicians, tech barons, and cross-border grifters. " +
@@ -54,7 +54,7 @@ const SCENES = {
       characters: []
     },
     {
-      bg: "assets/bgs/MSU.jpg",
+      bg: "assets/bgs/msu.jpg",
       centered: true,
       speaker: "MC",
       text: "And now, apparently, I was one of them.",
@@ -375,7 +375,7 @@ const SCENES = {
       characters: []
     },
     {
-      bg: "assets/bgs/bathroom.jpg",
+      bg: "assets/bgs/bathroom.png",
       centered: true,
       speaker: "MC",
       text: "Given the absurd wealth radiating from every corner of this institution—seriously, " +
@@ -383,170 +383,230 @@ const SCENES = {
       characters: []
     },
     {
-      bg: "assets/bgs/bathroom.jpg",
+      bg: "assets/bgs/bathroom.png",
       centered: true,
       speaker: "MC",
       text: "But whatever.",
       characters: []
     },
     {
-      bg: "assets/bgs/bathroom.jpg",
+      bg: "assets/bgs/bathroom.png",
       centered: true,
       speaker: "MC",
       text: "Elite borders, modern choices.",
       characters: []
     },
     {
-      bg: "assets/bgs/bathroom.jpg",
+      bg: "assets/bgs/bathroom.png",
       centered: true,
       speaker: "MC",
       text: "I'd assumed the place would be empty at past one in the morning. Apparently not. " +
       "Two muffled male voices rumbled from the sink area.",
       characters: [
-        { src: "assets/sprites/lacio/lacio-smug.png", x: "48%", scale: 1.05, active: false },
-        { src: "assets/sprites/spritesbg-char.png", x: "68%", scale: 1.05, active: false }
+        { src: "assets/sprites/sebastian/seb-eor-mo.png", x: "80%", scale: 1.05, active: false },
+        { src: "assets/sprites/juanito/jua-me-mc.png", x: "55%", scale: 1.055, active: false }
       ]
     },
     {
-      bg: "assets/bgs/bathroom.jpg",
+      bg: "assets/bgs/bathroom.png",
       centered: true,
       speaker: "MC",
       text: "Not particularly interested in attracting any more attention after my little eye-contact incident upstairs, " +
       "I hurried into an empty stall and locked the heavy oak door. A quick pit stop. Nothing more.",
       characters: [
-        { src: "assets/sprites/lacio/lacio-smug.png", x: "48%", scale: 1.05, active: false },
-        { src: "assets/sprites/spritesbg-char.png", x: "68%", scale: 1.05, active: false }
+        { src: "assets/sprites/sebastian/seb-me-mc.png", x: "80%", scale: 1.05, active: false },
+        { src: "assets/sprites/juanito/jua-me-mo.png", x: "55%", scale: 1.055, active: false }
       ]
     },
     {
-      bg: "assets/bgs/bathroom.jpg",
+      bg: "assets/bgs/bathroom.png",
       centered: true,
       speaker: "MC",
       text: "Once I was finished, I stepped back out to wash my hands. That's when I got a better look at the two students.",
-      characters: []
+      characters: [
+         { src: "assets/sprites/sebastian/seb-me-mc.png", x: "80%", scale: 1.05, active: false },
+         { src: "assets/sprites/juanito/jua-me-mc.png", x: "55%", scale: 1.055, active: false }
+      ]
     },
     {
-      bg: "assets/bgs/bathroom.jpg",
+      bg: "assets/bgs/bathroom.png",
       speaker: "MC",
       text: "I turned on the warm tap, pumping a dollop of scented soap into my hands.",
-      characters: []
+      characters: [
+         { src: "assets/sprites/sebastian/seb-me-mc.png", x: "80%", scale: 1.05, active: false },
+         { src: "assets/sprites/juanito/jua-me-mo.png", x: "55%", scale: 1.055, active: false }
+      ]
     },
     {
-      bg: "assets/bgs/bathroom.jpg",
+      bg: "assets/bgs/bathroom.png",
       centered: true,
       speaker: "MC",
       text: "“Should I ask them where the principal's office was? ...fuck it. I need directions. They're right there.”",
-      characters: []
+      characters: [
+         { src: "assets/sprites/sebastian/seb-me-mc.png", x: "80%", scale: 1.05, active: false },
+         { src: "assets/sprites/juanito/jua-me-mo.png", x: "55%", scale: 1.055, active: false }
+      ]
     },
     {
-      bg: "assets/bgs/bathroom.jpg",
+      bg: "assets/bgs/bathroom.png",
       speaker: "MC",
       text: "Before I could open my mouth, the mullet-haired boy aggressively yanks at his violet tie.",
-      characters: []
+      characters: [
+         { src: "assets/sprites/sebastian/seb-lu.png", x: "80%", scale: 1.05, active: false },
+         { src: "assets/sprites/juanito/jua-me-mo.png", x: "55%", scale: 1.055, active: false }
+      ]
     },
     {
-      bg: "assets/bgs/bathroom.jpg",
+      bg: "assets/bgs/bathroom.png",
       speaker: "SEBASTIAN",
       text: "Bro! I swear to actual fu—! If this tie ends up three inches too short ONE MORE TIME, I'm burning this entire school down!",
-      characters: []
+      characters: [
+         { src: "assets/sprites/sebastian/seb-me-r.png", x: "80%", scale: 1.05, active: true },
+         { src: "assets/sprites/juanito/jua-me-mc.png", x: "55%", scale: 1.055, active: false }
+      ]
     },
     {
-      bg: "assets/bgs/bathroom.jpg",
+      bg: "assets/bgs/bathroom.png",
       text: "His companion burst into a wheezing, breathless laugh, one hand resting against his own perfectly knotted tie.",
-      characters: []
+      characters: [
+         { src: "assets/sprites/sebastian/seb-lu.png", x: "80%", scale: 1.05, active: false },
+         { src: "assets/sprites/juanito/jua-lc-mc.png", x: "55%", scale: 1.055, active: true }
+      ]
     },
     {
-      bg: "assets/bgs/bathroom.jpg",
+      bg: "assets/bgs/bathroom.png",
       speaker: "JUANITO III",
       text: "You's been at it for ten-somethin' minutes now! Ya run a whole stock portfolio, but can't tie ah piece of silk?? " +
       "Ya look lik'a whole clown, Seb!",
-      characters: []
+      characters: [
+         { src: "assets/sprites/sebastian/seb-me-mc.png", x: "80%", scale: 1.05, active: false },
+         { src: "assets/sprites/juanito/jua-mc.png", x: "55%", scale: 1.055, active: true }
+      ]
     },
     {
-      bg: "assets/bgs/bathroom.jpg",
+      bg: "assets/bgs/bathroom.png",
       speaker: "SEBASTIAN",
       text: "Shut up and help me before I fold you in half, Juanito.",
-      characters: []
+      characters: [
+         { src: "assets/sprites/sebastian/seb-eob-mo.png", x: "80%", scale: 1.05, active: true },
+         { src: "assets/sprites/juanito/jua-mc.png", x: "55%", scale: 1.055, active: false }
+      ]
     },
     {
-      bg: "assets/bgs/bathroom.jpg",
+      bg: "assets/bgs/bathroom.png",
       speaker: "JUANITO III",
       text: "Nahh... 'm enjoyin' the view.",
-      characters: []
+      characters: [
+         { src: "assets/sprites/sebastian/seb-me-mc.png", x: "80%", scale: 1.05, active: false },
+         { src: "assets/sprites/juanito/jua-mc.png", x: "55%", scale: 1.055, active: true }
+      ]
     },
     {
-      bg: "assets/bgs/bathroom.jpg",
+      bg: "assets/bgs/bathroom.png",
       text: "Juanito crosses his arms, leaning back against the marble vanity with a smug little grin.",
-      characters: []
+      characters: [
+         { src: "assets/sprites/sebastian/seb-lu.png", x: "80%", scale: 1.05, active: false },
+         { src: "assets/sprites/juanito/jua-me-mc.png", x: "55%", scale: 1.055, active: false }
+      ]
     },
     {
-      bg: "assets/bgs/bathroom.jpg",
+      bg: "assets/bgs/bathroom.png",
       speaker: "JUANITO III",
       text: "Street menace struggles'n with school uni. Hah! Tragic!",
-      characters: []
+      characters: [
+         { src: "assets/sprites/sebastian/seb-lu.png", x: "80%", scale: 1.05, active: false },
+         { src: "assets/sprites/juanito/jua-me-mo.png", x: "55%", scale: 1.055, active: true }
+      ]
     },
     {
-      bg: "assets/bgs/bathroom.jpg",
+      bg: "assets/bgs/bathroom.png",
       text: "He turned back toward the mirror, adjusting his collar and admiring his own reflection. " +
       "'Seb', meanwhile, looked ready to declare war on the unfortunate piece of silk still tangled around his neck.",
-      characters: []
+      characters: [
+         { src: "assets/sprites/sebastian/seb-lu.png", x: "80%", scale: 1.05, active: false },
+         { src: "assets/sprites/juanito/jua-me-mc.png", x: "55%", scale: 1.055, active: false }
+      ]
     },
     {
-      bg: "assets/bgs/bathroom.jpg",
+      bg: "assets/bgs/bathroom.png",
       speaker: "MC",
       text: "I cleared my throat, shifting my grip on my luggage.”",
-      characters: []
+      characters: [
+         { src: "assets/sprites/sebastian/seb-lu.png", x: "80%", scale: 1.05, active: false },
+         { src: "assets/sprites/juanito/jua-me-mc.png", x: "55%", scale: 1.055, active: false }
+      ]
     },
     {
-      bg: "assets/bgs/bathroom.jpg",
+      bg: "assets/bgs/bathroom.png",
       centered: true,
       speaker: "MC",
       text: "“...Well. Here goes nothing.",
-      characters: []
+      characters: [
+         { src: "assets/sprites/sebastian/seb-lu.png", x: "80%", scale: 1.05, active: false },
+         { src: "assets/sprites/juanito/jua-me-mc.png", x: "55%", scale: 1.055, active: false }
+      ]
     },
     {
-      bg: "assets/bgs/bathroom.jpg",
+      bg: "assets/bgs/bathroom.png",
       speaker: "MC",
       text: "“...Hey. Do either of you know where the principal's office is?”",
-      characters: []
+      characters: [
+         { src: "assets/sprites/sebastian/seb-lu.png", x: "80%", scale: 1.05, active: false },
+         { src: "assets/sprites/juanito/jua-me-mc.png", x: "55%", scale: 1.055, active: false }
+      ]
     },
     {
-      bg: "assets/bgs/bathroom.jpg",
+      bg: "assets/bgs/bathroom.png",
       text: "The mullet-haired boy didn't even turn around. Instead, he scoffed, his ocean-blue eyes meeting mine through the mirror.",
-      characters: []
+      characters: [
+         { src: "assets/sprites/sebastian/seb-me-mc.png", x: "80%", scale: 1.05, active: false },
+         { src: "assets/sprites/juanito/jua-me-mc.png", x: "55%", scale: 1.055, active: false }
+      ]
     },
     {
-      bg: "assets/bgs/bathroom.jpg",
+      bg: "assets/bgs/bathroom.png",
       speaker: "SEBASTIAN",
       text: "Do I look like a freaking mall directory to you? Get lost.",
-      characters: []
+      characters: [
+         { src: "assets/sprites/sebastian/seb-ecr-mo.png", x: "80%", scale: 1.05, active: true },
+         { src: "assets/sprites/juanito/jua-lc-mc.png", x: "55%", scale: 1.055, active: false }
+      ]
     },
     {
-      bg: "assets/bgs/bathroom.jpg",
+      bg: "assets/bgs/bathroom.png",
       text: "Juanito didn't bother looking away from his reflection either. Though the feline grin on his face widened just a little.",
-      characters: []
+      characters: [
+         { src: "assets/sprites/sebastian/seb-lu.png", x: "80%", scale: 1.05, active: false },
+         { src: "assets/sprites/juanito/jua-eo-mo.png", x: "55%", scale: 1.055, active: false }
+      ]
     },
     {
-      bg: "assets/bgs/bathroom.jpg",
+      bg: "assets/bgs/bathroom.png",
       speaker: "JUANITO III",
       text: "Down da hall, tale a left 'n take da stairs down. Walk fast, fresh meat, " +
       "befo' mah boy here decides to use ya face as a punchin' bag.",
-      characters: []
+      characters: [
+         { src: "assets/sprites/sebastian/seb-me-mc.png", x: "80%", scale: 1.05, active: false },
+         { src: "assets/sprites/juanito/jua-eo-mo.png", x: "55%", scale: 1.055, active: true }
+      ]
     },
     {
-      bg: "assets/bgs/bathroom.jpg",
+      bg: "assets/bgs/bathroom.png",
       speaker: "MC",
       text: "I held my breath, taking a careful step backward.",
       characters: []
     },
     {
-      bg: "assets/bgs/bathroom.jpg",
+      bg: "assets/bgs/bathroom.png",
       speaker: "MC",
       text: "“Right... Thanks.”",
-      characters: []
+      characters: [
+         { src: "assets/sprites/sebastian/seb-me-mc.png", x: "80%", scale: 1.05, active: false },
+         { src: "assets/sprites/juanito/jua-eo-mo.png", x: "55%", scale: 1.055, active: false }
+      ]
     },
     {
-      bg: "assets/bgs/bathroom.jpg",
+      bg: "assets/bgs/bathroom.png",
       centered: true,
       speaker: "MC",
       text: "Without waiting for 'Seb' to add anything, I grabbed my luggage and made a quick, quiet exit. " +
