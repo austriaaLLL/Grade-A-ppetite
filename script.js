@@ -243,7 +243,7 @@ const SCENES = {
       speaker: "PENELOPE",
       text: "“I am the student council president, not a daycare worker for unemployed man-children.”",
       characters: [
-        { src: "assets/sprites/penelope/pen-mo.jpg", x: "18%", scale: 0.95, active: true },
+        { src: "assets/sprites/penelope/pen-default.jpg", x: "18%", scale: 0.95, active: true },
         { src: "assets/sprites/lacio/lacio-silencio.png", x: "48%", scale: 1.05, active: false },
         { src: "assets/sprites/spritesbg-char.png", x: "68%", scale: 0.55, active: false }
       ],
@@ -253,7 +253,7 @@ const SCENES = {
       speaker: "LACIO",
       text: "“But Penelope—!”",
       characters: [
-        { src: "assets/sprites/penelope/pen-default.png", x: "18%", scale: 0.95, active: false },
+        { src: "assets/sprites/penelope/pen-red-s.png", x: "18%", scale: 0.95, active: false },
         { src: "assets/sprites/lacio/lacio-scared.png", x: "48%", scale: 1.05, active: true },
         { src: "assets/sprites/spritesbg-char.png", x: "68%", scale: 0.55, active: false }
       ],
