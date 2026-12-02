@@ -149,7 +149,7 @@ const SCENES = {
       characters: [
         { src: "assets/sprites/penelope/pen-default.png", x: "18%", scale: 0.95, active: false },
         { src: "assets/sprites/lacio/lacio-blank.png", x: "48%", scale: 1.05, active: false },
-        { src: "assets/sprites/spritesbg-char.png", x: "68%", scale: 0.55, active: false }
+        { src: "assets/sprites/sprites/amane.png", x: "68%", scale: 0.55, active: false }
       ]
     },
     {
