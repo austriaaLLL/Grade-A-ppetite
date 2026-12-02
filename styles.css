@@ -17,7 +17,7 @@ body {
   font-family: 'Lora', serif;
 }
 
-/* 16:9 Responsive Game Viewport */
+/* 16:9 Game Viewport */
 #game-container {
   position: relative;
   width: 100vw;
@@ -45,7 +45,7 @@ body {
   display: none !important;
 }
 
-/* ================= 1. TITLE SCREEN ================= */
+/* ================= TITLE SCREEN ================= */
 .title-panel {
   position: absolute;
   top: 5%;
@@ -125,7 +125,7 @@ body {
   color: rgba(255, 255, 255, 0.65);
 }
 
-/* ================= 2. GAMEPLAY SCREEN ================= */
+/* ================= GAMEPLAY SCREEN ================= */
 #bg-layer {
   position: absolute;
   inset: 0;
@@ -154,7 +154,7 @@ body {
   filter: brightness(0.75);
 }
 
-/* Smooth black curtain for background & scene changes */
+/* Smooth black curtain for background n scene changes */
 #scene-fader {
   position: absolute;
   inset: 0;
@@ -222,7 +222,7 @@ body {
   background: rgba(70, 70, 78, 0.95);
 }
 
-/* Bottom Dialogue Box & White Name Tag */
+/* Bottom Dialogue Box n White Name Tag */
 #dialogue-wrapper {
   position: absolute;
   bottom: 4.5%;
