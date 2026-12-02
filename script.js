@@ -4,7 +4,7 @@
    and order-dependent endings.
    ========================================================================== */
 const SCENES = {
-  // 1. Opening scene where MC talks to themselves in the center of the screen
+  // 1. Opening scene 
   intro: [
     {
       bg: "assets/bgs/phone.jpg",
@@ -42,7 +42,7 @@ const SCENES = {
       bg: "assets/bgs/msu.jpg",
       centered: true,
       speaker: "MC",
-      text: "Midas State Academy.",
+      text: "Midas State University.",
       characters: []
     },
     {
@@ -70,7 +70,7 @@ const SCENES = {
     }
   ],
 
-  // 2. Choice hub where MC picks places to visit
+  // 2. Hallway
   inmsu: [
     {
       bg: "assets/bgs/hallway.jpg",
@@ -84,19 +84,20 @@ const SCENES = {
       centered: true,
       speaker: "MC",
       text: "Inside was just as extravagant. " +
-      "A grand, silent hall bathed in soft yellow light, with polished floors and brass signs mounted along pristine crimson walls.",
+      "A grand, silent hall bathed in soft yellow light, with polished floors and brass signs mounted along pristine walls.",
       characters: []
     },
     {
       bg: "assets/bgs/stairway.jpg",
       centered: true,
       speaker: "MC",
-      text: "After a minute of wandering, I eventually came across a wide marble staircase. I stopped to read the sign.",
+      text: "After a minute of wandering, I eventually came across a staircase. I stopped to read the sign.",
       characters: [],
       nextScene: "hub"
     },
   ],
-  
+
+ // 3. Choices
   hub: [
     {
       type: "choice",
@@ -109,13 +110,13 @@ const SCENES = {
         },
         { id: "dorms", 
           label: "↓ DOWNSTAIRS | Student Dormitories & Residential Quarters", 
-          lockedLabel: "🔒 Go to the Restrooms first!",
+          lockedLabel: "Go to the Restrooms first!",
           requires: ["cafeteria", "bathroom"],
           targetScene: "dorms" 
         },
         { id: "bathroom",
           label: "← BEHIND | Restrooms & Facilities",
-          lockedLabel: "🔒 Go to the Cafeteria first!",
+          lockedLabel: "Go to the Cafeteria first!",
           requires: "cafeteria", 
           targetScene: "bathroom" }
       ],
@@ -123,7 +124,7 @@ const SCENES = {
     }
   ],
 
-  // 3. Cafeteria scene
+  // 4. Cafeteria scene
   cafeteria: [
     {
       bg: "assets/bgs/hallway.jpg",
@@ -149,7 +150,7 @@ const SCENES = {
       characters: [
         { src: "assets/sprites/penelope/pen-default.png", x: "18%", scale: 0.95, active: false },
         { src: "assets/sprites/lacio/lacio-blank.png", x: "48%", scale: 1.05, active: false },
-        { src: "assets/sprites/sprites/amane.png", x: "68%", scale: 0.55, active: false }
+        { src: "assets/sprites/amane/ama-uf.png", x: "68%", scale: 0.55, active: false }
       ]
     },
     {
@@ -161,7 +162,7 @@ const SCENES = {
       characters: [
         { src: "assets/sprites/penelope/pen-default.png", x: "18%", scale: 0.95, active: false },
         { src: "assets/sprites/lacio/lacio-smug.png", x: "48%", scale: 1.05, active: false },
-        { src: "assets/sprites/spritesbg-char.png", x: "68%", scale: 0.55, active: false }
+        { src: "assets/sprites/amane/ama-uf.png", x: "68%", scale: 0.55, active: false }
       ]
     },
     {
@@ -172,7 +173,7 @@ const SCENES = {
       characters: [
         { src: "assets/sprites/penelope/pen-default.png", x: "18%", scale: 0.95, active: false },
         { src: "assets/sprites/lacio/lacio-proud-mo.png", x: "48%", scale: 1.05, active: false },
-        { src: "assets/sprites/spritesbg-char.png", x: "68%", scale: 0.55, active: false }
+        { src: "assets/sprites/amane/ama-uf.png", x: "68%", scale: 0.55, active: false }
       ]
     },
     {
@@ -184,7 +185,7 @@ const SCENES = {
       characters: [
         { src: "assets/sprites/penelope/pen-red-s.png", x: "18%", scale: 0.95, active: false },
         { src: "assets/sprites/lacio/lacio-smug.png", x: "48%", scale: 1.05, active: true },
-        { src: "assets/sprites/spritesbg-char.png", x: "68%", scale: 0.55, active: false }
+        { src: "assets/sprites/amane/ama-uf.png", x: "68%", scale: 0.55, active: false }
       ]
     },
     {
@@ -193,7 +194,7 @@ const SCENES = {
       characters: [
         { src: "assets/sprites/penelope/pen-red-s.png", x: "18%", scale: 0.95, active: false },
         { src: "assets/sprites/lacio/lacio-smug-rarm.png", x: "48%", scale: 1.05, active: true },
-        { src: "assets/sprites/spritesbg-char.png", x: "68%", scale: 0.55, active: false }
+        { src: "assets/sprites/amane/ama-lu.png", x: "68%", scale: 0.55, active: false }
       ]
     },
     {
@@ -205,7 +206,7 @@ const SCENES = {
       characters: [
         { src: "assets/sprites/penelope/pen-red-s.png", x: "18%", scale: 0.95, active: false },
         { src: "assets/sprites/lacio/lacio-smug-rarm.png", x: "48%", scale: 1.05, active: true },
-        { src: "assets/sprites/spritesbg-char.png", x: "68%", scale: 0.55, active: false }
+        { src: "assets/sprites/amane/ama-lu.png", x: "68%", scale: 0.55, active: false }
       ],
     },
     {
@@ -214,7 +215,7 @@ const SCENES = {
       characters: [
         { src: "assets/sprites/penelope/pen-red-s.png", x: "18%", scale: 0.95, active: false },
         { src: "assets/sprites/lacio/lacio-proud-mc.png", x: "48%", scale: 1.05, active: true },
-        { src: "assets/sprites/spritesbg-char.png", x: "68%", scale: 0.55, active: false }
+        { src: "assets/sprites/amane/ama-lu.png", x: "68%", scale: 0.55, active: false }
       ],
     },
     {
@@ -225,7 +226,7 @@ const SCENES = {
       characters: [
         { src: "assets/sprites/penelope/pen-red-s.png", x: "18%", scale: 0.95, active: false },
         { src: "assets/sprites/lacio/lacio-proud-mo.png", x: "48%", scale: 1.05, active: true },
-        { src: "assets/sprites/spritesbg-char.png", x: "68%", scale: 0.55, active: false }
+        { src: "assets/sprites/amane/ama-uf-ew.png", x: "68%", scale: 0.55, active: false }
       ],
     },
     {
@@ -235,7 +236,7 @@ const SCENES = {
       characters: [
         { src: "assets/sprites/penelope/pen-red-mo.png", x: "18%", scale: 0.95, active: true },
         { src: "assets/sprites/lacio/lacio-silencio.png", x: "48%", scale: 1.05, active: false },
-        { src: "assets/sprites/spritesbg-char.png", x: "68%", scale: 0.55, active: false }
+        { src: "assets/sprites/amane/ama-uf-ew.png", x: "68%", scale: 0.55, active: false }
       ],
     },
     {
@@ -245,7 +246,7 @@ const SCENES = {
       characters: [
         { src: "assets/sprites/penelope/pen-default.png", x: "18%", scale: 0.95, active: true },
         { src: "assets/sprites/lacio/lacio-silencio.png", x: "48%", scale: 1.05, active: false },
-        { src: "assets/sprites/spritesbg-char.png", x: "68%", scale: 0.55, active: false }
+        { src: "assets/sprites/amane/ama-uf-ew.png", x: "68%", scale: 0.55, active: false }
       ],
     },
     {
@@ -255,7 +256,7 @@ const SCENES = {
       characters: [
         { src: "assets/sprites/penelope/pen-red-s.png", x: "18%", scale: 0.95, active: false },
         { src: "assets/sprites/lacio/lacio-scared.png", x: "48%", scale: 1.05, active: true },
-        { src: "assets/sprites/spritesbg-char.png", x: "68%", scale: 0.55, active: false }
+        { src: "assets/sprites/amane/ama-uf-ew.png", x: "68%", scale: 0.55, active: false }
       ],
     },
     {
@@ -265,7 +266,7 @@ const SCENES = {
       characters: [
         { src: "assets/sprites/penelope/pen-ecg-mo.png", x: "18%", scale: 0.95, active: true },
         { src: "assets/sprites/lacio/lacio-scared.png", x: "48%", scale: 1.05, active: false },
-        { src: "assets/sprites/spritesbg-char.png", x: "68%", scale: 0.55, active: false }
+        { src: "assets/sprites/amane/ama-uf-ew.png", x: "68%", scale: 0.55, active: false }
       ],
     },
     {
@@ -275,7 +276,7 @@ const SCENES = {
       characters: [
         { src: "assets/sprites/penelope/pen-default.png", x: "18%", scale: 0.95, active: false },
         { src: "assets/sprites/lacio/lacio-silencio.png", x: "48%", scale: 1.05, active: false },
-        { src: "assets/sprites/spritesbg-char.png", x: "68%", scale: 0.55, active: false }
+        { src: "assets/sprites/amane/ama-uf-ew.png", x: "68%", scale: 0.55, active: false }
       ],
     },
     {
@@ -286,7 +287,7 @@ const SCENES = {
       characters: [
         { src: "assets/sprites/penelope/pen-eog-mo.png", x: "18%", scale: 0.95, active: false },
         { src: "assets/sprites/lacio/lacio-silencio.png", x: "48%", scale: 1.05, active: false },
-        { src: "assets/sprites/spritesbg-char.png", x: "68%", scale: 0.55, active: false }
+        { src: "assets/sprites/amane/ama-uf-ew.png", x: "68%", scale: 0.55, active: false }
       ],
     },
     {
@@ -297,7 +298,7 @@ const SCENES = {
       characters: [
         { src: "assets/sprites/penelope/pen-red-s.png", x: "18%", scale: 0.95, active: false },
         { src: "assets/sprites/lacio/lacio-silencio.png", x: "48%", scale: 1.05, active: false },
-        { src: "assets/sprites/spritesbg-char.png", x: "68%", scale: 0.55, active: false }
+        { src: "assets/sprites/amane/ama-uf-ew.png", x: "68%", scale: 0.55, active: false }
       ],
     },
     {
@@ -307,7 +308,7 @@ const SCENES = {
       characters: [
         { src: "assets/sprites/penelope/pen-ci.png", x: "18%", scale: 0.95, active: true },
         { src: "assets/sprites/lacio/lacio-blank.png", x: "48%", scale: 1.05, active: false },
-        { src: "assets/sprites/spritesbg-char.png", x: "68%", scale: 0.55, active: false }
+        { src: "assets/sprites/amane/ama-uf-ew.png", x: "68%", scale: 0.55, active: false }
       ],
     },
     {
@@ -319,7 +320,7 @@ const SCENES = {
       characters: [
         { src: "assets/sprites/penelope/pen-cs.png", x: "18%", scale: 0.95, active: true },
         { src: "assets/sprites/lacio/lacio-blank.png", x: "48%", scale: 1.05, active: false },
-        { src: "assets/sprites/spritesbg-char.png", x: "68%", scale: 0.55, active: false }
+        { src: "assets/sprites/amane/ama-uf-ew.png", x: "68%", scale: 0.55, active: false }
       ],
     },
     {
@@ -330,7 +331,7 @@ const SCENES = {
       characters: [
         { src: "assets/sprites/penelope/pen-cs.png", x: "18%", scale: 0.95, active: true },
         { src: "assets/sprites/lacio/lacio-blank.png", x: "48%", scale: 1.05, active: false },
-        { src: "assets/sprites/spritesbg-char.png", x: "68%", scale: 0.55, active: false }
+        { src: "assets/sprites/amane/ama-uf-ew.png", x: "68%", scale: 0.55, active: false }
       ],
     },
     {
@@ -341,7 +342,7 @@ const SCENES = {
       characters: [
         { src: "assets/sprites/penelope/pen-cs.png", x: "18%", scale: 0.95, active: false },
         { src: "assets/sprites/lacio/lacio-blank.png", x: "48%", scale: 1.05, active: false },
-        { src: "assets/sprites/spritesbg-char.png", x: "68%", scale: 0.55, active: false }
+        { src: "assets/sprites/amane/ama-uf-ew.png", x: "68%", scale: 0.55, active: false }
       ],
     },
     {
@@ -356,7 +357,7 @@ const SCENES = {
     }
   ],
 
-  // 4. Restrooms scene
+  // 5. Restrooms scene
   bathroom: [
     {
       bg: "assets/bgs/hallway.jpg",
@@ -616,11 +617,90 @@ const SCENES = {
     },
   ],
 
+   // 6 Katyanable bump
   dorms: [
-
+     {
+      bg: "assets/bgs/dorms.jpg",
+      centered: true,
+      speaker: "MC",
+      text: "Finally! A quiet hallwa—",
+      characters: []
+     },
+     {
+      bg: "assets/bgs/dorms.jpg",
+      speaker: "MC",
+      text: "Oof!",
+      characters: [
+         { src: "assets/sprites/katya/kat-default.png", x: "50%", scale: 1.10, active: false }
+      ]
+     },
+     {
+      bg: "assets/bgs/dorms.jpg",
+      speaker: "KATYA",
+      text: "...You look lost. And fragile. Tender.",
+      characters: [
+         { src: "assets/sprites/katya/kat-eob-mo.png", x: "50%", scale: 1.10, active: true }
+      ]
+     },
+     {
+      bg: "assets/bgs/dorms.jpg",
+      speaker: "MC",
+      text: "E-excuse me?",
+      characters: [
+         { src: "assets/sprites/katya/kat-eob-mc.png", x: "50%", scale: 1.10, active: false }
+      ]
+     },
+     {
+      bg: "assets/bgs/dorms.jpg",
+      speaker: "KATYA",
+      text: "Office is at the other end of the hall. Turn left at the busted vending machine.",
+      characters: [
+         { src: "assets/sprites/katya/kat-ecb-mo.png", x: "50%", scale: 1.10, active: true }
+      ]
+     },
+     {
+      bg: "assets/bgs/dorms.jpg",
+      speaker: "MC",
+      text: "Right. Thanks. Did you just get out of the pool? You're... soaked.",
+      characters: [
+         { src: "assets/sprites/katya/kat-eob-mc.png", x: "50%", scale: 1.10, active: false }
+      ]
+     },
+     {
+      bg: "assets/bgs/dorms.jpg",
+      speaker: "KATYA",
+      text: "Brazilian Jiu-Jitsu training. Have to keep jaw and grip strong. Never know " +
+         "what you need to tear into.",
+      characters: [
+         { src: "assets/sprites/katya/kat-eob-mo.png", x: "50%", scale: 1.10, active: true }
+      ]
+     },
+     {
+      bg: "assets/bgs/dorms.jpg",
+      speaker: "MC",
+      text: "O-kayyy, er, good workout.",
+      characters: [
+         { src: "assets/sprites/katya/kat-eob-mc.png", x: "50%", scale: 1.10, active: false }
+      ]
+     },
+     {
+      bg: "assets/bgs/dorms.jpg",
+      speaker: "MC",
+      text: "Quite. I have a big appetite today. Welcome to Midas State University!",
+      characters: [
+         { src: "assets/sprites/katya/kat-ecb-mo.png", x: "50%", scale: 1.10, active: true }
+      ]
+     },
+     {
+      bg: "assets/bgs/dorms.jpg",
+      centered: true,
+      speaker: "MC",
+      text: "Appetite? Weird way to word things... whatever. Now I just need to find the principal's office.",
+      characters: []
+     }
   ],
 
-  // 5. Ending scene with MC dialogue depending on visit order
+  // unused... don't scrap tho
   ending_mc: [
     {
       type: "ending",
@@ -637,7 +717,7 @@ const SCENES = {
 };
 
 /* ==========================================================================
-   GAME ENGINE STATE & LOGIC
+   GAME ENGINE STATE n LOGIC
    ========================================================================== */
 let currentSceneKey = "intro";
 let currentStepIndex = 0;
