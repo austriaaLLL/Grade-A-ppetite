@@ -243,7 +243,7 @@ const SCENES = {
       speaker: "PENELOPE",
       text: "“I am the student council president, not a daycare worker for unemployed man-children.”",
       characters: [
-        { src: "assets/sprites/penelope/pen-default.jpg", x: "18%", scale: 0.95, active: true },
+        { src: "assets/sprites/penelope/pen-default.png", x: "18%", scale: 0.95, active: true },
         { src: "assets/sprites/lacio/lacio-silencio.png", x: "48%", scale: 1.05, active: false },
         { src: "assets/sprites/spritesbg-char.png", x: "68%", scale: 0.55, active: false }
       ],
@@ -284,7 +284,7 @@ const SCENES = {
       speaker: "MC",
       text: "I retrieved my sandwich from the counter and took a cautious bite, slowly backing toward the exit.",
       characters: [
-        { src: "assets/sprites/penelope/pen-eog-mo.jpg", x: "18%", scale: 0.95, active: false },
+        { src: "assets/sprites/penelope/pen-eog-mo.png", x: "18%", scale: 0.95, active: false },
         { src: "assets/sprites/lacio/lacio-silencio.png", x: "48%", scale: 1.05, active: false },
         { src: "assets/sprites/spritesbg-char.png", x: "68%", scale: 0.55, active: false }
       ],
@@ -441,7 +441,7 @@ const SCENES = {
       bg: "assets/bgs/bathroom.png",
       centered: true,
       speaker: "MC",
-      text: "“Should I ask them where the principal's office was? ...fuck it. I need directions. They're right there.”",
+      text: "Should I ask them where the principal's office was? ...fuck it. I need directions. They're right there.",
       characters: [
          { src: "assets/sprites/sebastian/seb-me-mc.png", x: "80%", scale: 1.05, active: false },
          { src: "assets/sprites/juanito/jua-me-mo.png", x: "55%", scale: 1.055, active: false }
@@ -459,7 +459,7 @@ const SCENES = {
     {
       bg: "assets/bgs/bathroom.png",
       speaker: "SEBASTIAN",
-      text: "Bro! I swear to actual fu—! If this tie ends up three inches too short ONE MORE TIME, I'm burning this entire school down!",
+      text: "“Bro! I swear to actual fu—! If this tie ends up three inches too short ONE MORE TIME, I'm burning this entire school down!”",
       characters: [
          { src: "assets/sprites/sebastian/seb-me-r.png", x: "80%", scale: 1.05, active: true },
          { src: "assets/sprites/juanito/jua-me-mc.png", x: "55%", scale: 1.055, active: false }
@@ -476,8 +476,8 @@ const SCENES = {
     {
       bg: "assets/bgs/bathroom.png",
       speaker: "JUANITO III",
-      text: "You's been at it for ten-somethin' minutes now! Ya run a whole stock portfolio, but can't tie ah piece of silk?? " +
-      "Ya look lik'a whole clown, Seb!",
+      text: "“You's been at it for ten-somethin' minutes now! Ya run a whole stock portfolio, but can't tie ah piece of silk?? " +
+      "Ya look lik'a whole clown, Seb!”",
       characters: [
          { src: "assets/sprites/sebastian/seb-me-mc.png", x: "80%", scale: 1.05, active: false },
          { src: "assets/sprites/juanito/jua-mc.png", x: "55%", scale: 1.055, active: true }
@@ -486,7 +486,7 @@ const SCENES = {
     {
       bg: "assets/bgs/bathroom.png",
       speaker: "SEBASTIAN",
-      text: "Shut up and help me before I fold you in half, Juanito.",
+      text: "“Shut up and help me before I fold you in half, Juanito.”",
       characters: [
          { src: "assets/sprites/sebastian/seb-eob-mo.png", x: "80%", scale: 1.05, active: true },
          { src: "assets/sprites/juanito/jua-mc.png", x: "55%", scale: 1.055, active: false }
@@ -495,7 +495,7 @@ const SCENES = {
     {
       bg: "assets/bgs/bathroom.png",
       speaker: "JUANITO III",
-      text: "Nahh... 'm enjoyin' the view.",
+      text: "“Nahh... 'm enjoyin' the view.”",
       characters: [
          { src: "assets/sprites/sebastian/seb-me-mc.png", x: "80%", scale: 1.05, active: false },
          { src: "assets/sprites/juanito/jua-mc.png", x: "55%", scale: 1.055, active: true }
@@ -512,7 +512,7 @@ const SCENES = {
     {
       bg: "assets/bgs/bathroom.png",
       speaker: "JUANITO III",
-      text: "Street menace struggles'n with school uni. Hah! Tragic!",
+      text: "“Street menace struggles'n with school uni. Hah! Tragic!”",
       characters: [
          { src: "assets/sprites/sebastian/seb-lu.png", x: "80%", scale: 1.05, active: false },
          { src: "assets/sprites/juanito/jua-me-mo.png", x: "55%", scale: 1.055, active: true }
@@ -530,7 +530,7 @@ const SCENES = {
     {
       bg: "assets/bgs/bathroom.png",
       speaker: "MC",
-      text: "I cleared my throat, shifting my grip on my luggage.”",
+      text: "I cleared my throat, shifting my grip on my luggage.",
       characters: [
          { src: "assets/sprites/sebastian/seb-lu.png", x: "80%", scale: 1.05, active: false },
          { src: "assets/sprites/juanito/jua-me-mc.png", x: "55%", scale: 1.055, active: false }
@@ -540,7 +540,7 @@ const SCENES = {
       bg: "assets/bgs/bathroom.png",
       centered: true,
       speaker: "MC",
-      text: "“...Well. Here goes nothing.",
+      text: "...Well. Here goes nothing.",
       characters: [
          { src: "assets/sprites/sebastian/seb-lu.png", x: "80%", scale: 1.05, active: false },
          { src: "assets/sprites/juanito/jua-me-mc.png", x: "55%", scale: 1.055, active: false }
@@ -566,7 +566,7 @@ const SCENES = {
     {
       bg: "assets/bgs/bathroom.png",
       speaker: "SEBASTIAN",
-      text: "Do I look like a freaking mall directory to you? Get lost.",
+      text: "“Do I look like a freaking mall directory to you? Get lost.”",
       characters: [
          { src: "assets/sprites/sebastian/seb-ecr-mo.png", x: "80%", scale: 1.05, active: true },
          { src: "assets/sprites/juanito/jua-lc-mc.png", x: "55%", scale: 1.055, active: false }
@@ -583,8 +583,8 @@ const SCENES = {
     {
       bg: "assets/bgs/bathroom.png",
       speaker: "JUANITO III",
-      text: "Down da hall, tale a left 'n take da stairs down. Walk fast, fresh meat, " +
-      "befo' mah boy here decides to use ya face as a punchin' bag.",
+      text: "“Down da hall, tale a left 'n take da stairs down. Walk fast, fresh meat, " +
+      "befo' mah boy here decides to use ya face as a punchin' bag.”",
       characters: [
          { src: "assets/sprites/sebastian/seb-me-mc.png", x: "80%", scale: 1.05, active: false },
          { src: "assets/sprites/juanito/jua-eo-mo.png", x: "55%", scale: 1.055, active: true }
